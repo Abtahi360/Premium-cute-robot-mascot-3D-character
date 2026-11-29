@@ -1,0 +1,18 @@
+{
+  "name": "robot-mascot-studio-tools",
+  "private": true,
+  "description": "Dev-only tooling for the isolated mascot preview: GLB validation, inspection and headless browser QA.",
+  "type": "module",
+  "scripts": {
+    "validate": "node validate-glb.mjs ../export/robot_mascot.glb",
+    "inspect": "gltf-transform inspect ../export/robot_mascot.glb",
+    "vendor": "node vendor-three.mjs",
+    "qa": "node browser-qa.mjs"
+  },
+  "devDependencies": {
+    "@gltf-transform/cli": "^4.5.1",
+    "gltf-validator": "^2.0.0-dev.3.10",
+    "puppeteer-core": "^25.16.0",
+    "three": "^0.170.0"
+  }
+}
