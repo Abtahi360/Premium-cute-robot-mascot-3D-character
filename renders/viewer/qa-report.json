@@ -1,0 +1,211 @@
+{
+  "when": "2026-11-06T17:07:02.107Z",
+  "browser": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+  "results": [
+    {
+      "name": "GLB loads in the preview",
+      "pass": true,
+      "detail": "{\"triangles\":144314,\"meshes\":140,\"bones\":41,\"materials\":13,\"clips\":[\"Explain\",\"Idle\",\"Point\",\"Wave\"],\"bytes\":3114716,\"height\":1.072,\"morphTargets\":[\"Happy\",\"Talk\",\"Flat\"]}"
+    },
+    {
+      "name": "All four clips present",
+      "pass": true,
+      "detail": "Explain,Idle,Point,Wave"
+    },
+    {
+      "name": "Morph targets present",
+      "pass": true,
+      "detail": "Happy,Talk,Flat"
+    },
+    {
+      "name": "Full 360 degree orbit completed",
+      "pass": true,
+      "detail": "8 stops"
+    },
+    {
+      "name": "Polar angle clamped above floor",
+      "pass": true,
+      "detail": "phi=1.693"
+    },
+    {
+      "name": "Mouse drag rotates the camera",
+      "pass": true,
+      "detail": "dTheta=-0.99 rad"
+    },
+    {
+      "name": "Wheel zoom works",
+      "pass": true,
+      "detail": "2.89 -> 1.22"
+    },
+    {
+      "name": "Zoom is clamped (no clipping into the model)",
+      "pass": true,
+      "detail": "closest radius 1.22 m"
+    },
+    {
+      "name": "Reset view returns to the home framing",
+      "pass": true,
+      "detail": "theta=-0.52 phi=1.40"
+    },
+    {
+      "name": "Arrow keys orbit",
+      "pass": true,
+      "detail": "theta -0.52 -> -0.26"
+    },
+    {
+      "name": "Turntable rotates",
+      "pass": true,
+      "detail": "dTheta=-0.222 in 1.5 s"
+    },
+    {
+      "name": "Turntable can be stopped",
+      "pass": true,
+      "detail": "dTheta after stop=-0.0001"
+    },
+    {
+      "name": "Wave clip plays",
+      "pass": true,
+      "detail": "current=Wave"
+    },
+    {
+      "name": "Wave returns to Idle afterwards",
+      "pass": true,
+      "detail": "current=Idle"
+    },
+    {
+      "name": "Explain clip plays",
+      "pass": true,
+      "detail": "current=Explain"
+    },
+    {
+      "name": "Explain returns to Idle afterwards",
+      "pass": true,
+      "detail": "current=Idle"
+    },
+    {
+      "name": "Point clip plays",
+      "pass": true,
+      "detail": "current=Point"
+    },
+    {
+      "name": "Point returns to Idle afterwards",
+      "pass": true,
+      "detail": "current=Idle"
+    },
+    {
+      "name": "Face \"happy\" applies",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Face \"speaking\" applies",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Face \"thinking\" applies",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Face \"default\" applies",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No console errors or page errors (desktop)",
+      "pass": true,
+      "detail": "clean"
+    },
+    {
+      "name": "No failed requests (desktop)",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "laptop: canvas fills viewport",
+      "pass": true,
+      "detail": "{\"cw\":1024,\"ch\":700,\"vw\":1024,\"vh\":700,\"dockRight\":1012,\"dockLeft\":12,\"dockOverflow\":false,\"scrollW\":1024,\"minTarget\":44}"
+    },
+    {
+      "name": "laptop: no horizontal page scroll",
+      "pass": true,
+      "detail": "scrollWidth=1024"
+    },
+    {
+      "name": "laptop: every dock control visible (no overflow)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "laptop: touch targets >= 44px",
+      "pass": true,
+      "detail": "min=44"
+    },
+    {
+      "name": "laptop: no console errors",
+      "pass": true,
+      "detail": "clean"
+    },
+    {
+      "name": "tablet: canvas fills viewport",
+      "pass": true,
+      "detail": "{\"cw\":820,\"ch\":1180,\"vw\":820,\"vh\":1180,\"dockRight\":808,\"dockLeft\":12,\"dockOverflow\":false,\"scrollW\":820,\"minTarget\":44}"
+    },
+    {
+      "name": "tablet: no horizontal page scroll",
+      "pass": true,
+      "detail": "scrollWidth=820"
+    },
+    {
+      "name": "tablet: every dock control visible (no overflow)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "tablet: touch targets >= 44px",
+      "pass": true,
+      "detail": "min=44"
+    },
+    {
+      "name": "tablet: no console errors",
+      "pass": true,
+      "detail": "clean"
+    },
+    {
+      "name": "mobile: canvas fills viewport",
+      "pass": true,
+      "detail": "{\"cw\":390,\"ch\":844,\"vw\":390,\"vh\":844,\"dockRight\":378,\"dockLeft\":12,\"dockOverflow\":false,\"scrollW\":390,\"minTarget\":44}"
+    },
+    {
+      "name": "mobile: no horizontal page scroll",
+      "pass": true,
+      "detail": "scrollWidth=390"
+    },
+    {
+      "name": "mobile: every dock control visible (no overflow)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile: touch targets >= 44px",
+      "pass": true,
+      "detail": "min=44"
+    },
+    {
+      "name": "mobile: no console errors",
+      "pass": true,
+      "detail": "clean"
+    },
+    {
+      "name": "mobile: touch drag orbits",
+      "pass": true,
+      "detail": "dTheta=-0.89"
+    },
+    {
+      "name": "Missing GLB shows a clear error",
+      "pass": true,
+      "detail": "export/robot_mascot.glb was not found on the preview server."
+    }
+  ]
+}
