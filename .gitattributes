@@ -1,0 +1,6 @@
+# Normalise text line endings; keep binary assets untouched
+* text=auto eol=lf
+*.blend binary
+*.glb   binary
+*.png   binary
+*.jpg   binary
