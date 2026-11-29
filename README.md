@@ -32,7 +32,7 @@
 <!-- Status -->
 <img src="https://img.shields.io/badge/Status-Complete-2EA44F?style=for-the-badge" alt="Status: Complete">
 <img src="https://img.shields.io/badge/QA-15%2F15_Passed-2EA44F?style=for-the-badge" alt="QA 15 of 15 passed">
-<img src="https://img.shields.io/badge/License-All_Rights_Reserved-6E7681?style=for-the-badge" alt="License: All rights reserved">
+<a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-F5C542?style=for-the-badge" alt="License: MIT"></a>
 
 <br><br>
 
@@ -42,6 +42,7 @@
 [Tech Stack](#%EF%B8%8F-tech-stack--3d-pipeline) ·
 [Structure](#-folder-structure) ·
 [Getting Started](#-installation-local-preview--usage) ·
+[License](#-license) ·
 [Author](#-author--contact)
 
 </div>
@@ -315,6 +316,7 @@ flowchart LR
 ```text
 robot-mascot-studio/
 ├── 📄 README.md                  ← you are here
+├── 📜 LICENSE                    ← MIT License
 ├── 📋 QA_CHECKLIST.md            ← what was tested, how, and the results
 ├── 🖧 serve.mjs                  ← zero-dependency local server (127.0.0.1:5174)
 ├── 📚 docs/
@@ -454,6 +456,16 @@ See [`QA_CHECKLIST.md`](QA_CHECKLIST.md) for the full test results and [`docs/RE
 
 ---
 
+## 📜 License
+
+This project is released under the [MIT License](LICENSE). You are free to use, modify and distribute the code,
+model and renders, including commercially, as long as the copyright notice is kept.
+
+The vendored Three.js files in `preview/assets/vendor/three/` are © three.js authors and are distributed under their
+own [MIT License](preview/assets/vendor/three/LICENSE).
+
+---
+
 ## 👤 Author & Contact
 
 <div align="center">
@@ -471,7 +483,7 @@ If you like this mascot, consider giving the repository a ⭐
 <div align="center">
 <sub>
 
-© Abtahi Islam. All rights reserved. The vendored Three.js files in `preview/assets/vendor/three/` are © three.js authors, MIT License.
+© 2026 Abtahi Islam · Released under the <a href="LICENSE">MIT License</a>
 
 </sub>
 </div>
